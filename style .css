@@ -1,0 +1,10 @@
+body {
+    text-align:center;
+    font-family: Helvetica, san_serif;
+}
+#dice {
+    font-size: 320px;
+}
+#dice:hover {
+    cursor: pointer;
+}
